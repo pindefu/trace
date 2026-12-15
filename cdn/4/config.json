@@ -275,35 +275,8 @@
     },
     "layout_17": {
       "type": "FIXED",
-      "order": [
-        "0"
-      ],
-      "content": {
-        "0": {
-          "type": "WIDGET",
-          "bbox": {
-            "left": "0%",
-            "right": "0%",
-            "top": "0%",
-            "bottom": "0%",
-            "width": "100%",
-            "height": "100%"
-          },
-          "widgetId": "widget_13",
-          "setting": {
-            "autoProps": {
-              "left": false,
-              "right": false,
-              "top": false,
-              "bottom": false,
-              "height": "STRETCH",
-              "width": "STRETCH"
-            },
-            "vCenter": false,
-            "hCenter": false
-          }
-        }
-      },
+      "order": [],
+      "content": {},
       "label": "Second"
     },
     "layout_47": {
@@ -731,26 +704,22 @@
       "content": {
         "0": {
           "type": "WIDGET",
+          "widgetId": "widget_47",
           "bbox": {
-            "left": "0%",
-            "right": "0%",
-            "top": "0%",
-            "bottom": "0%",
-            "width": "100%",
-            "height": "100%"
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
           },
-          "widgetId": "widget_13",
           "setting": {
             "autoProps": {
-              "left": false,
               "right": false,
-              "top": false,
-              "bottom": false,
-              "height": "STRETCH",
-              "width": "STRETCH"
-            },
-            "vCenter": false,
-            "hCenter": false
+              "left": true,
+              "top": true,
+              "bottom": false
+            }
           }
         }
       },
@@ -999,26 +968,22 @@
       "content": {
         "0": {
           "type": "WIDGET",
+          "widgetId": "widget_47",
           "bbox": {
-            "left": "0%",
-            "right": "0%",
-            "top": "0%",
-            "bottom": "0%",
-            "width": "100%",
-            "height": "100%"
+            "left": "0.0%",
+            "right": "0.0%",
+            "top": "0.0%",
+            "bottom": "0.0%",
+            "width": "100.0%",
+            "height": "100.0%"
           },
-          "widgetId": "widget_13",
           "setting": {
             "autoProps": {
-              "left": false,
+              "left": true,
               "right": false,
-              "top": false,
-              "bottom": false,
-              "height": "STRETCH",
-              "width": "STRETCH"
-            },
-            "vCenter": false,
-            "hCenter": false
+              "top": true,
+              "bottom": false
+            }
           }
         }
       },
@@ -1542,87 +1507,6 @@
       },
       "label": "Sidebar"
     },
-    "widget_13": {
-      "uri": "widgets/common/table/",
-      "version": "1.17.0",
-      "config": {
-        "layersConfig": [],
-        "arrangeType": "TABS",
-        "tableMode": "MAP",
-        "enableMapExtentFilter": true
-      },
-      "id": "widget_13",
-      "dataActions": {
-        "showOnMap": {
-          "config": {
-            "isUseCustomSymbol": true,
-            "symbolOption": {
-              "pointSymbol": {
-                "type": "esriSMS",
-                "color": [
-                  255,
-                  255,
-                  0,
-                  150
-                ],
-                "angle": 0,
-                "xoffset": 0,
-                "yoffset": 0,
-                "size": 12,
-                "style": "esriSMSCircle",
-                "outline": {
-                  "type": "esriSLS",
-                  "color": [
-                    255,
-                    255,
-                    0,
-                    150
-                  ],
-                  "width": 1,
-                  "style": "esriSLSSolid"
-                }
-              },
-              "polylineSymbol": {
-                "type": "esriSLS",
-                "color": [
-                  255,
-                  255,
-                  0,
-                  150
-                ],
-                "width": 0.75,
-                "style": "esriSLSSolid"
-              },
-              "polygonSymbol": {
-                "type": "esriSFS",
-                "color": [
-                  255,
-                  255,
-                  0,
-                  150
-                ],
-                "outline": {
-                  "type": "esriSLS",
-                  "color": [
-                    255,
-                    255,
-                    0,
-                    150
-                  ],
-                  "width": 1,
-                  "style": "esriSLSSolid"
-                },
-                "style": "esriSFSSolid"
-              }
-            }
-          }
-        }
-      },
-      "useMapWidgetIds": [
-        "widget_6"
-      ],
-      "label": "Table"
-    },
     "widget_22": {
       "uri": "widgets/common/search/",
       "version": "1.17.0",
@@ -1825,7 +1709,7 @@
         "direction": "VERTICAL",
         "collapseSide": "SECOND",
         "overlay": false,
-        "size": "300px",
+        "size": "50%",
         "divider": {
           "visible": true,
           "lineStyle": {
@@ -1880,7 +1764,7 @@
             "width": "1px"
           }
         },
-        "defaultState": 0
+        "defaultState": 1
       },
       "id": "widget_36",
       "layouts": {
@@ -1940,7 +1824,7 @@
         "direction": "VERTICAL",
         "collapseSide": "SECOND",
         "overlay": false,
-        "size": "300px",
+        "size": "50%",
         "divider": {
           "visible": true,
           "lineStyle": {
@@ -1995,7 +1879,7 @@
             "width": "1px"
           }
         },
-        "defaultState": 0
+        "defaultState": 1
       },
       "id": "widget_38",
       "layouts": {
@@ -2482,13 +2366,13 @@
     },
     "backgroundColor": "var(--dark-700)"
   },
-  "publishTimestamp": 1797286231117,
+  "publishTimestamp": 1797292437918,
   "attributes": {
     "portalUrl": "https://dev.gis.mswd.org/portal",
     "isWebTier": false,
-    "clientId": "",
+    "clientId": "mKxtRvKLXoDxPTru",
     "express": false,
-    "title": "Trace 2",
+    "title": "Trace",
     "description": "",
     "type": "Web Experience",
     "thumbnail": null
@@ -2606,5 +2490,5 @@
       }
     }
   },
-  "timestamp": 1797286229814
+  "timestamp": 1797292436937
 }
